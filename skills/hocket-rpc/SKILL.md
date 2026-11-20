@@ -1,6 +1,6 @@
 ---
 name: hocket-rpc
-description: Observe and drive a running hocket TUI over its agent control socket. Use when asked to look at, filter, flag, archive, or set reminders on the user's Raindrop bookmarks in hocket; to read what hocket is currently showing; to stage a batch and execute it; or to watch hocket for changes. Triggers include "what's in hocket", "flag these for archive", "set a reminder on that bookmark", "filter hocket for X", "execute the batch", "hocket control socket", "hocket agent".
+description: Drives a running hocket TUI via `hocket agent`. Use only when the user mentions hocket.
 allowed-tools: Bash(hocket agent:*)
 ---
 
