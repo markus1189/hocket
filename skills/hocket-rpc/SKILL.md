@@ -1,6 +1,6 @@
 ---
 name: hocket-rpc
-description: Drives a running hocket TUI via `hocket agent`. Use only when the user mentions hocket.
+description: Drives a running hocket TUI via `hocket agent`.
 allowed-tools: Bash(hocket agent:*)
 ---
 
